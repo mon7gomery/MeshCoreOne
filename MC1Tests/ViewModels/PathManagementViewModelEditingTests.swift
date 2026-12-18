@@ -49,13 +49,18 @@ struct PathManagementViewModelEditingTests {
   @Test
   @MainActor
   func `addCodes adds hashes that match no known node`() {
+
       let vm = PathManagementViewModel(defaults: makeSuiteDefaults())
       let result = vm.addCodes("AB")
       #expect(result.added == ["AB"])
       #expect(result.notFound.isEmpty)
       #expect(vm.editablePath.count == 1)
       #expect(vm.editablePath[0].hashBytes == Data([0xAB]))
+<<<<<<< HEAD
       #expect(vm.editablePath[0].publicKey == nil)
+=======
+      #expect(vm.editablePath[0].publicKey = nil)
+>>>>>>> 14c939b48cf8d2cd4cae9d6b13dedc70b4d3f7c7
   }
     
     
