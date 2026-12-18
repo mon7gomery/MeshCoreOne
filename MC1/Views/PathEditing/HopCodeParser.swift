@@ -19,6 +19,7 @@ enum HopCodeParser {
     hashSize: Int,
     existingHashes: Set<Data>,
     remainingCapacity: Int?,
+    allowUnresolved: Bool = false,
     resolve: (Data) -> (publicKey: Data, name: String?)?
   ) -> [HopCodeClassification] {
     let codes = input
@@ -39,7 +40,8 @@ enum HopCodeParser {
       if pathHashes.contains(hashData) {
         return HopCodeClassification(code: code, status: .alreadyInPath)
       }
-      guard let resolved = resolve(hashData) else {
+      let resolved = resolve(hashData)
+      if resolved == nil, !allowUnresolved {
         return HopCodeClassification(code: code, status: .notFound)
       }
       if let remainingCapacity, added >= remainingCapacity {
@@ -47,7 +49,7 @@ enum HopCodeParser {
       }
       added += 1
       pathHashes.insert(hashData)
-      let hop = PathHop(hashBytes: hashData, publicKey: resolved.publicKey, resolvedName: resolved.name)
+      let hop = PathHop(hashBytes: hashData, publicKey: resolved?.publicKey, resolvedName: resolved?.name)
       return HopCodeClassification(code: code, status: .willAdd(hop))
     }
   }

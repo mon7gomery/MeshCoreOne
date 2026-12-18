@@ -658,7 +658,8 @@ extension PathManagementViewModel: HopPickerSource {
       input: input,
       hashSize: hashSize,
       existingHashes: existing,
-      remainingCapacity: remaining
+      remainingCapacity: remaining,
+      allowUnresolved: true
     ) { hash in
       guard let publicKey = resolveHashToPublicKey(hash) else { return nil }
       return (publicKey, resolveHashToName(hash))
