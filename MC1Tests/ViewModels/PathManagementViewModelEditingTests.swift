@@ -56,7 +56,6 @@ struct PathManagementViewModelEditingTests {
       #expect(result.notFound.isEmpty)
       #expect(vm.editablePath.count == 1)
       #expect(vm.editablePath[0].hashBytes == Data([0xAB]))
-
       #expect(vm.editablePath[0].publicKey == nil)
   }
     
