@@ -1320,6 +1320,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "Si la connexion, une commande ou la télémétrie du contact ne fonctionne pas sur le chemin direct, la tentative s’arrête. L’option Routage Flood, sur l’écran de connexion, efface le chemin enregistré de ce nœud.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "Modification du chemin";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "Autoriser les sauts inconnus";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "Permet d’ajouter un saut par son préfixe hex, même s’il ne correspond à aucun répéteur ou salon connu.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

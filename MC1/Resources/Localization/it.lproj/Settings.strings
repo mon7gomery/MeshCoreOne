@@ -1370,6 +1370,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "Se l’accesso, un comando o la telemetria del contatto non funziona sul percorso diretto, si ferma. Nella schermata di accesso, Routing flood cancella il percorso salvato di quel nodo.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "Modifica del percorso";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "Consenti hop sconosciuti";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "Consente di aggiungere un hop tramite il suo prefisso esadecimale, anche se non corrisponde a un ripetitore o a una stanza noti.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

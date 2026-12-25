@@ -1320,6 +1320,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "Jeśli logowanie, polecenie albo telemetria kontaktu nie działa na bezpośredniej trasie, zatrzymuje się. Routing flood na ekranie logowania usuwa zapisaną trasę tego węzła.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "Edycja ścieżki";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "Zezwalaj na nieznane przeskoki";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "Pozwala dodać przeskok za pomocą prefiksu hex, nawet jeśli nie pasuje do żadnego znanego przekaźnika ani pokoju.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

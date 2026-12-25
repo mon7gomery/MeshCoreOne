@@ -64,6 +64,8 @@ public enum AppStorageKey: String {
   case dmFloodAttempts
   /// Off keeps the known route after a timeout. A missing key means on.
   case remoteFloodFallback
+  /// Lets contact path editing add hop codes that match no known node.
+  case allowUnknownHops
   case lastStaleCleanupDate
   case frequentEmojis
   case recentReactionEmojis
@@ -128,6 +130,7 @@ public enum AppStorageKey: String {
   public static let defaultDMDirectAttempts: Int = DMSendBudget.defaultDirectAttempts
   public static let defaultDMFloodAttempts: Int = DMSendBudget.defaultFloodAttempts
   public static let defaultRemoteFloodFallback: Bool = RemoteFloodFallback.defaultEnabled
+  public static let defaultAllowUnknownHops: Bool = false
   /// `timeIntervalSinceReferenceDate` of the last cleanup; 0 means never ran.
   public static let defaultLastStaleCleanupDate: Double = 0
   /// Shared default for every notification toggle case.

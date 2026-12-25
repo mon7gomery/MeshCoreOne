@@ -40,6 +40,8 @@ struct AdvancedSettingsView: View {
 
       PathFallbackSettingsSection()
 
+      PathEditingSettingsSection()
+
       // Battery Curve
       BatteryCurveSection(
         availablePresets: OCVPreset.selectablePresets,

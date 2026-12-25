@@ -48,9 +48,20 @@ struct PathManagementViewModelEditingTests {
 
   @Test
   @MainActor
+  func `addCodes rejects unknown hashes by default`() {
+    let vm = PathManagementViewModel(defaults: makeSuiteDefaults())
+    let result = vm.addCodes("AB")
+    #expect(result.notFound == ["AB"])
+    #expect(vm.editablePath.isEmpty)
+  }
+
+  @Test
+  @MainActor
   func `addCodes adds hashes that match no known node`() {
 
-      let vm = PathManagementViewModel(defaults: makeSuiteDefaults())
+      let defaults = makeSuiteDefaults()
+      defaults.set(true, forKey: AppStorageKey.allowUnknownHops.rawValue)
+      let vm = PathManagementViewModel(defaults: defaults)
       let result = vm.addCodes("AB")
       #expect(result.added == ["AB"])
       #expect(result.notFound.isEmpty)

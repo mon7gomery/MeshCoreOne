@@ -32,6 +32,7 @@ public struct BackupUserDefaults: Codable, Sendable, Equatable {
   public var dmDirectAttempts: Int?
   public var dmFloodAttempts: Int?
   public var remoteFloodFallback: Bool?
+  public var allowUnknownHops: Bool?
   public var discoverySortOrder: String?
   public var nodesSortOrder: String?
   public var tracePathViewMode: String?
@@ -160,6 +161,7 @@ public struct BackupUserDefaults: Codable, Sendable, Equatable {
     (\.useDefaultTranslationApp, AppStorageKey.useDefaultTranslationApp.rawValue),
     (\.translationOffersEnabled, AppStorageKey.translationOffersEnabled.rawValue),
     (\.remoteFloodFallback, AppStorageKey.remoteFloodFallback.rawValue),
+    (\.allowUnknownHops, AppStorageKey.allowUnknownHops.rawValue),
     (\.notifyContactMessages, AppStorageKey.notifyContactMessages.rawValue),
     (\.notifyChannelMessages, AppStorageKey.notifyChannelMessages.rawValue),
     (\.notifyRoomMessages, AppStorageKey.notifyRoomMessages.rawValue),

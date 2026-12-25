@@ -1320,6 +1320,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "Якщо вхід, команда або телеметрія контакту не працюють за прямим маршрутом, вони зупиняються. Flood-маршрутизація на екрані входу видаляє збережений маршрут цього вузла.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "Редагування маршруту";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "Дозволити невідомі хопи";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "Дає змогу додати хоп за його hex-префіксом, навіть якщо він не відповідає жодному відомому ретранслятору чи кімнаті.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

@@ -1360,6 +1360,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "로그인, 명령, 연락처 텔레메트리가 직접 경로에서 작동하지 않으면 중단됩니다. 로그인 화면의 플러드 라우팅은 해당 노드의 저장된 경로를 삭제합니다.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "경로 편집";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "알 수 없는 홉 허용";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "알려진 리피터나 룸과 일치하지 않아도 16진수 접두사로 홉을 추가할 수 있습니다.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

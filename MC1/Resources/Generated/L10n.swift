@@ -6045,6 +6045,14 @@ public enum L10n {
         public static let topo = L10n.tr("Settings", "offlineMaps.layer.topo", fallback: "Topography")
       }
     }
+    public enum PathEditing {
+      /// Switch that lets path editing add hops that match no known node
+      public static let allowUnknownHops = L10n.tr("Settings", "pathEditing.allowUnknownHops", fallback: "Allow Unknown Hops")
+      /// Footer explaining unknown hops
+      public static let footer = L10n.tr("Settings", "pathEditing.footer", fallback: "Lets you add a hop by its hex prefix, even if it doesn't match a known repeater or room.")
+      /// Section header for contact path editing
+      public static let header = L10n.tr("Settings", "pathEditing.header", fallback: "Path Editing")
+    }
     public enum PathFallback {
       /// Switch that clears the known route after a timeout
       public static let fallback = L10n.tr("Settings", "pathFallback.fallback", fallback: "Fall Back to Flood")

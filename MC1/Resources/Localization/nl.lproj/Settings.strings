@@ -1320,6 +1320,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "Als inloggen, een opdracht of telemetrie van het contact niet via de directe route werkt, stopt het. Flood-routing op het inlogscherm wist de opgeslagen route van dat knooppunt.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "Pad bewerken";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "Onbekende hops toestaan";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "Hiermee kun je een hop toevoegen via de hex-prefix, ook als die niet overeenkomt met een bekende repeater of kamer.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

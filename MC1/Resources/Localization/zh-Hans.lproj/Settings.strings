@@ -1355,6 +1355,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "如果登录、命令或联系人遥测在直接路由上不通，就会停止。登录界面上的“泛洪路由”会清除该节点已保存的路由。";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "路径编辑";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "允许未知跳点";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "允许通过十六进制前缀添加跳点，即使它与任何已知的转发节点或房间都不匹配。";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

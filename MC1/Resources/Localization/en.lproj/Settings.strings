@@ -1360,6 +1360,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "If sign-in, a command, or contact telemetry doesn't work on the direct path, it stops. Flood Routing on the sign-in screen clears that node's saved path.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "Path Editing";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "Allow Unknown Hops";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "Lets you add a hop by its hex prefix, even if it doesn't match a known repeater or room.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

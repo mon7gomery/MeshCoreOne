@@ -146,8 +146,10 @@ final class PathManagementViewModel {
   private var contactServiceProvider: @MainActor () -> ContactService? = { nil }
   private var connectedDeviceProvider: @MainActor () -> DeviceDTO? = { nil }
   private let recents: RecentHopsStore
+  private let defaults: UserDefaults
 
   init(defaults: UserDefaults = .standard) {
+    self.defaults = defaults
     recents = RecentHopsStore(defaults: defaults)
   }
 
@@ -659,7 +661,7 @@ extension PathManagementViewModel: HopPickerSource {
       hashSize: hashSize,
       existingHashes: existing,
       remainingCapacity: remaining,
-      allowUnresolved: true
+      allowUnresolved: defaults.bool(forKey: AppStorageKey.allowUnknownHops.rawValue)
     ) { hash in
       guard let publicKey = resolveHashToPublicKey(hash) else { return nil }
       return (publicKey, resolveHashToName(hash))

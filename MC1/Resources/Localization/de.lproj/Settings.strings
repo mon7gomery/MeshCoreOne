@@ -1320,6 +1320,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "Wenn auf der direkten Route die Anmeldung, ein Befehl oder die Telemetrie für einen Kontakt nicht funktioniert, wird nicht weiter versucht. Wenn du auf dem Bildschirm zur Anmeldung Flood-Routing einschaltest, wird die gespeicherte Route dieses Knotens gelöscht.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "Pfadbearbeitung";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "Unbekannte Hops erlauben";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "Ermöglicht es, einen Hop per Hex-Präfix hinzuzufügen, auch wenn er zu keinem bekannten Repeater oder Raum passt.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

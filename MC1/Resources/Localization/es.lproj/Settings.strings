@@ -1320,6 +1320,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "Si iniciar sesión, un comando o la telemetría del contacto no funciona por la ruta directa, se detiene. Activar Enrutamiento Flood en la pantalla para iniciar sesión borra la ruta guardada de ese nodo.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "Edición de ruta";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "Permitir saltos desconocidos";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "Permite añadir un salto por su prefijo hex, aunque no coincida con ningún repetidor o sala conocidos.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */

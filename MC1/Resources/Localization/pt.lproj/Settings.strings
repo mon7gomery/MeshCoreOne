@@ -1370,6 +1370,17 @@
 /* Footer when path fallback is off */
 "pathFallback.footerOff" = "Se o início de sessão, um comando ou a telemetria do contacto não funcionar na rota direta, a tentativa termina. A opção «Encaminhamento por difusão» no ecrã de início de sessão limpa a rota guardada desse nó.";
 
+// MARK: - Path Editing
+
+/* Section header for contact path editing */
+"pathEditing.header" = "Edição da rota";
+
+/* Switch that lets path editing add hops that match no known node */
+"pathEditing.allowUnknownHops" = "Permitir saltos desconhecidos";
+
+/* Footer explaining unknown hops */
+"pathEditing.footer" = "Permite adicionar um salto pelo seu prefixo hexadecimal, mesmo que não corresponda a um repetidor ou sala conhecidos.";
+
 // MARK: - BLE Status Indicator
 
 /* Menu item to send a zero-hop advertisement */
